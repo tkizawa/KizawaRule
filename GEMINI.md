@@ -35,3 +35,7 @@
 - `Installer` フォルダ（`.\Installer`）は Git のコミット対象外（`.gitignore` に追加）とすること。
 - Microsoft Store に登録する場合は `.\MSIX` フォルダに msix ファイルを作成すること。アーキテクチャは x64 と Arm64 を作成すること。
 - `MSIX` フォルダ（`.\MSIX`）は Git のコミット対象外（`.gitignore` に追加）とすること。
+
+## ライセンス規約
+
+- 著作権者名を Tomokazu Kizawa として MIT ライセンス関連ファイルを作成すること。
